@@ -1,1 +1,1 @@
-com.ignorelist.idontknow.plugin.data.EconomyData
+com.ignorelist.idontknow.plugin.Plugin
